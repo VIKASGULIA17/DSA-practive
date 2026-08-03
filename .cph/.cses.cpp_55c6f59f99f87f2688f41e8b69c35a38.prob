@@ -1,0 +1,1 @@
+{"name":"Local: cses","url":"/home/shino/Documents/dsa/cses.cpp","tests":[{"id":1782564573359,"input":"8 3\n1 2 3 2 5 2 4 4","output":"0 1 1 1 2 0"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/shino/Documents/dsa/cses.cpp","group":"local","local":true}
