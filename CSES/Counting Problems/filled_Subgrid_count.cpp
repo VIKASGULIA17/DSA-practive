@@ -14,7 +14,6 @@ void solve(vector<string> &grid, char ch)
         {
             if (grid[i][j] != ch)
             {
-
                 continue;
             }
 
